@@ -1,6 +1,6 @@
 {
   "name": "@technothatch/winwm",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Window management CLI/MCP for Windows (list/move/resize/focus/close) — ydotool for Windows.",
   "license": "MIT",
   "type": "module",
